@@ -141,7 +141,7 @@ void mostrarResultados(
     cout << endl << "Horarios validos: " << soluciones.size() << endl;
 
     if (soluciones.empty()) {
-        cout << "No hay ningun horario." << endl;
+        cout << endl << "No existe solucion." << endl;
     }
 
     for (int i = 0; i < soluciones.size() && i < 5; i++) {
