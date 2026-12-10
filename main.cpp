@@ -37,11 +37,11 @@ int main() {
 
         switch (opcion) {
             case 1:
-                nombreArchivo = "smart_scheduler_ejemplo.txt";
+                nombreArchivo = "smart_scheduler_ejemplo.csv";
                 break;
 
             case 2:
-                nombreArchivo = "smart_scheduler_sin_solucion.txt";
+                nombreArchivo = "smart_scheduler_sin_solucion.csv";
                 break;
 
             case 3:
