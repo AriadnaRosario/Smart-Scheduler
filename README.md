@@ -41,7 +41,7 @@ Opciones intentadas: 177
 podas por conflicto: 67
 ```
 
-## Integrante
+## Estudiante
 
 - Ariadna Rosario Cabán
 
