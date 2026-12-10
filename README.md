@@ -5,7 +5,7 @@
 
 El proyecto es un programa desarrollado en C++ que permite generar horarios académicos sin conflictos mediante el algoritmo de backtracking recursivo. El programa selecciona una sección de cada curso y descarta las combinaciones que presentan conflictos de horario.
 
-## Lenguaje y herramientas
+## Lenguaje 
 
 - C++ 
 
